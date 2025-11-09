@@ -1,0 +1,105 @@
+:root {
+  --fundo: #E8D7C9;
+  --texto: #3A2E26;
+  --branco: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--fundo);
+  color: var(--texto);
+}
+
+/* Hero section */
+.hero {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;
+}
+
+.menu {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+}
+
+.menu ul {
+  list-style: none;
+  display: inline-flex;
+  gap: 40px;
+  padding: 12px 24px;
+  background: rgba(255,255,255,0.5);
+  backdrop-filter: blur(10px);
+  border-radius: 40px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--texto);
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  padding-bottom: 4px;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.menu a:hover, .menu a.ativo {
+  border-bottom: 2px solid var(--texto);
+}
+
+/* Intro */
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+  gap: 40px;
+}
+
+.logo {
+  width: 180px;
+  border-radius: 8px;
+}
+
+.intro-text h1 {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: var(--texto);
+  line-height: 1.4;
+  letter-spacing: 0.3px;
+}
+
+@media (max-width: 800px) {
+  .intro {
+    flex-direction: column;
+    text-align: center;
+  }
+  .logo {
+    width: 140px;
+  }
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 80px;
+  padding: 30px;
+  background-color: rgba(0,0,0,0.05);
+  font-size: 0.9rem;
+}
